@@ -56,7 +56,7 @@ All of these local model paths have $0 API charges. Electricity and hardware tim
 
 ## Voice behavior
 
-RAVEN automatically arms **ARISE** when the page loads and microphone permission has already been granted. Say “ARISE” and RAVEN answers, “Good day, Noah. What can I help you with today?” The first browser permission still requires one click on ARISE because browsers do not permit sites to bypass microphone approval. Adaptive room-noise calibration uses a patient 2.1–2.6 second endpoint window so natural pauses do not end the turn prematurely. Kokoro renders at 1.27x speed, trims trailing silence to about 70 ms, and prefetches sentence audio while preserving playback order. Speaking over output or pressing **Interrupt** immediately returns to listening. Ending a conversation returns to ARISE listening unless you switch ARISE off.
+RAVEN automatically arms **ARISE** when the page loads and microphone permission has already been granted. Say “ARISE” and RAVEN answers, “Good day, friend. What can I help you with today?” The first browser permission still requires one click on ARISE because browsers do not permit sites to bypass microphone approval. Adaptive room-noise calibration uses a patient 2.1–2.6 second endpoint window so natural pauses do not end the turn prematurely. Kokoro renders at 1.27x speed, trims trailing silence to about 70 ms, and prefetches sentence audio while preserving playback order. Speaking over output or pressing **Interrupt** immediately returns to listening. Ending a conversation returns to ARISE listening unless you switch ARISE off.
 
 ARISE is not yet an OS-level always-on wake service. That requires a trained custom wake model and a native tray/home gateway.
 
