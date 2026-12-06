@@ -65,7 +65,7 @@ class Settings(BaseSettings):
     spotify_playback_enabled: bool = False
     spotify_market: str = "US"
     raven_timezone: str = "America/New_York"
-    raven_owner_name: str = "Noah"
+    raven_owner_name: str = "friend"
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 
