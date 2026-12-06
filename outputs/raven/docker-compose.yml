@@ -86,7 +86,7 @@ services:
       SPOTIFY_PLAYBACK_ENABLED: ${SPOTIFY_PLAYBACK_ENABLED:-false}
       SPOTIFY_MARKET: ${SPOTIFY_MARKET:-US}
       RAVEN_TIMEZONE: ${RAVEN_TIMEZONE:-America/New_York}
-      RAVEN_OWNER_NAME: ${RAVEN_OWNER_NAME:-Noah}
+      RAVEN_OWNER_NAME: ${RAVEN_OWNER_NAME:-friend}
       WORLD_AISSTREAM_API_KEY: ${WORLD_AISSTREAM_API_KEY:-}
       WORLD_LL2_TOKEN: ${WORLD_LL2_TOKEN:-}
     ports: ["127.0.0.1:8080:8080"]
@@ -173,7 +173,7 @@ services:
     volumes:
       - ../..:/workspace:rw
       - type: bind
-        source: ${RAVEN_PROJECTS_ROOT:-C:/Users/ark73/Documents/Codex/RAVEN-Projects}
+        source: ${RAVEN_PROJECTS_ROOT:-./projects}
         target: /external-projects
       # Mask the host secret file inside the otherwise repository-scoped mount.
       # A real empty file is portable across Docker Desktop and Linux hosts.
