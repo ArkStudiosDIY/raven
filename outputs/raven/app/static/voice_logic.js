@@ -10,7 +10,7 @@
       audio.play().catch(error=>finish(true,error));
     }),
     hasWakePhrase:text=>/\barise\b/i.test(String(text||'')),
-    wakeGreeting:(name='Noah')=>`Good day, ${String(name||'Noah')}. What can I help you with today?`,
+    wakeGreeting:(name='friend')=>`Good day, ${String(name||'friend')}. What can I help you with today?`,
     speechThreshold:noiseFloor=>Math.max(.022,Number(noiseFloor||0)*2.6),
     bargeThreshold:noiseFloor=>Math.max(.055,Number(noiseFloor||0)*3.8),
     isSpeechTurn:({activeFrames=0,speechMs=0,confidence=1,noSpeechProbability=0,text=''})=>activeFrames>=8&&speechMs>=280&&confidence>=.30&&noSpeechProbability<=.72&&String(text).trim().length>0,
