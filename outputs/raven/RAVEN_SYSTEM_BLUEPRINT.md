@@ -36,7 +36,7 @@ The browser never receives an OpenAI key, Ollama credential, database password, 
 
 ## ARISE wake phrase
 
-ARISE automatically arms while the RAVEN page is open when microphone permission has already been granted. Overlapping 2.4-second windows are sent to the local Faster-Whisper service with `ARISE Raven` as hot words. A recognized whole-word `ARISE` opens the voice session and speaks, “Good day, Noah. What can I help you with today?” Ending the session returns to wake listening unless ARISE is switched off. The first browser microphone approval still requires a user gesture. This is intentionally labeled **browser-active**, not OS-level always-on.
+ARISE automatically arms while the RAVEN page is open when microphone permission has already been granted. Overlapping 2.4-second windows are sent to the local Faster-Whisper service with `ARISE Raven` as hot words. A recognized whole-word `ARISE` opens the voice session and speaks, “Good day, friend. What can I help you with today?” Ending the session returns to wake listening unless ARISE is switched off. The first browser microphone approval still requires a user gesture. This is intentionally labeled **browser-active**, not OS-level always-on.
 
 ## Memory admission: how RAVEN decides
 
