@@ -61,11 +61,11 @@ def conversational_shortcut(message:str)->str|None:
     if re.fullmatch(r"(?:wait(?: wait)?(?: raven)?|interrupt|stop talking|hold on)",low):return "Okay—I’m listening."
     if low in {'go ahead and','okay go ahead and'}:return 'Go ahead—I’m listening.'
     if re.fullmatch(r"(?:hello|hey|hi)(?: raven)?",low):
-        return "Hello, Noah. What can I help you with?"
+        return "Hello, friend. What can I help you with?"
     if re.fullmatch(r"(?:hey |hi )?(?:raven )?(?:how are you|how's it going)(?: today)?",low):
-        return "I'm doing well, Noah. I'm here and ready—how are you doing?"
+        return "I'm doing well, friend. I'm here and ready—how are you doing?"
     if re.fullmatch(r"(?:hey |hi |hello )?(?:raven )?(?:can you hear me|are you there)",low):
-        return "I can hear you, Noah. Go ahead."
+        return "I can hear you, friend. Go ahead."
     if re.fullmatch(r"(?:yeah|well|so|okay|ok|um|uh)(?: i mean)?",low) or low.endswith(("you know","i mean")):
         return "Go ahead—I'm listening."
     if len(low.split())<=5 and re.search(r"\b(atlanta|tomorrow|there|for me)\b",low):
