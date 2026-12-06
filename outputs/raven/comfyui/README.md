@@ -12,7 +12,7 @@ Installed and acceptance-tested workflows:
 Run the complete stack from PowerShell with:
 
 ```powershell
-Set-Location "C:\Users\ark73\Documents\Codex\2026-08-04\https-github-com-nousresearch-hermes-agent\outputs\raven"
+Set-Location "<your Raven checkout>"
 .\start-raven.ps1
 ```
 
