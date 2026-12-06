@@ -90,7 +90,7 @@ def test_instagram_media_url_requires_public_https():
 
 
 def test_career_package_is_bounded_and_version_checksum_is_stable():
-    package=normalize_application_package({"resume_markdown":"# Noah\n"+"Experience "*20,"cover_letter":"Hello","match_score":140,"strengths":["Sales","sales"],"gaps":["AWS"],"answers":[{"question":"Why us?","answer":"Mission fit","basis":"resume"},{"question":"","answer":"ignored"}]})
+    package=normalize_application_package({"resume_markdown":"# friend\n"+"Experience "*20,"cover_letter":"Hello","match_score":140,"strengths":["Sales","sales"],"gaps":["AWS"],"answers":[{"question":"Why us?","answer":"Mission fit","basis":"resume"},{"question":"","answer":"ignored"}]})
     assert package["match_score"] == 100
     assert package["strengths"] == ["Sales"]
     assert package["answers"] == [{"question":"Why us?","answer":"Mission fit","basis":"resume"}]
@@ -311,7 +311,7 @@ def test_job_discovery_normalizes_deduplicates_and_scores_explainably():
 
 
 def test_resume_artifacts_are_real_pdf_and_docx_files():
-    resume="# Noah Candidate\nAtlanta · noah@example.com\n## EXPERIENCE\n- Built a qualified sales pipeline.\n## SKILLS\nSaaS, CRM"
+    resume="# friend Candidate\nAtlanta · friend@example.com\n## EXPERIENCE\n- Built a qualified sales pipeline.\n## SKILLS\nSaaS, CRM"
     pdf=render_pdf(resume);docx=render_docx(resume)
     assert pdf.startswith(b"%PDF") and len(pdf)>500
     assert docx.startswith(b"PK") and len(docx)>1000
