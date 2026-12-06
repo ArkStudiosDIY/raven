@@ -14,7 +14,7 @@ work/hermes-agent/   Pinned open-source Hermes dependency
 ## Clone and open
 
 ```powershell
-git clone --recurse-submodules https://github.com/noahw2025/raven.git
+git clone --recurse-submodules https://github.com/ArkStudiosDIY/raven.git
 Set-Location raven
 code .
 ```
